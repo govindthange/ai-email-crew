@@ -1,8 +1,22 @@
-# The Email Crew
+# The Agentic Email Crew
 
-This workspace follows a microservices-style architecture for email automation and processing.
+The Agentic Email Crew is a multi AI agent solution to reading and processig 100s of daily emails from microsoft outlook inbox, ingesting them as a daily batch of 250+ emails, transforming them into a structured JSON archive, deduplicating + clustering them into semantic topics, analyzing each topic for context, sentiment and urgency, and finally generating two variations of executive summaries and interactive visual mindmaps — all grouped differently for different reader needs.
+
+### Agentic Email Crew Strategy
+
+![Strategy Diagram](./docs/diagrams/aec-strategy.png)
+
+### Agentic Email Crew Workflow
+
+![Strategy Diagram](./docs/diagrams/aec-workflow.png)
+
+### Agentic Email Crew Architecture
+
+![Strategy Diagram](./docs/diagrams/aec-architecture.png)
 
 ## Project Structure
+
+Below workspace follows a microservices-style architecture for email automation and processing.
 
 - **[react-shell/](./react-shell/README.md)**: The main microfrontend host (Shell) that federates other UIs.
 - **[email-reader-ui/](./email-reader-ui/README.md)**: A React-based microfrontend for interacting with the email service.
