@@ -48,7 +48,7 @@ conv-variation1   conv-variation2
 -YYYYMMDD.json    -YYYYMMDD.json
      │               │
      └───────┬────────┘
-             │  (Parallel Branches Start Here)
+             │ (Parallel Branches Start Here)
      ┌───────┴───────────────────────────────┐
      ▼                                       ▼
 ┌─────────┐                             ┌─────────┐
@@ -76,7 +76,7 @@ conv-variation1   conv-variation2
      │                    │                      │                    │
      ▼                    ▼                      ▼                    ▼
 mindmap-v1.html      report-v1.md         mindmap-v2.html        report-v2.md
- (Interactive)       (Human report)         (Interactive)        (Human report)
+ (Interactive)      (Human report)         (Interactive)        (Human report)
 ```
 
 **Process Mode:** Sequential between Agent 1 → 2 → (3a ∥ 3b) → (4a ∥ 4b) → [(5a ∥ 5a) ∥ (6a ∥ 6b)]
@@ -138,8 +138,9 @@ Each element in the root array is an email object with at minimum the following 
 
 | File | Produced By | Consumed By |
 |---|---|---|
-| `archive-YYYYMMDD.json` | External / Input | Agent 1 |
 | `agent-config.xml` | External / Config | Agent 1, 2 |
+| `agent-definitions.xml` | External / Config | Agent 1, 2, 3a, 3b, 4a, 4b, 5a, 5b, 6a, 6b |
+| `archive-YYYYMMDD.json` | External / Input | Agent 1 |
 | `clusters-YYYYMMDD.json` | Agent 1 | Agent 2 |
 | `conversation-variation1-YYYYMMDD.json` | Agent 2 | Agent 3a |
 | `conversation-variation2-YYYYMMDD.json` | Agent 2 | Agent 3b |
